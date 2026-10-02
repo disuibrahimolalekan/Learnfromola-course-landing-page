@@ -82,7 +82,7 @@ You're receiving this because you requested details on learnfromola.online.`;
 
   // Attempt 2: log the lead to the Google Sheet — runs regardless of email outcome
   try {
-    const sheetRes = await fetch('https://script.google.com/macros/s/AKfycbyggGw2rUZiZ6aqBrivWMmiJmB6LpmXFJHk1cCaDfM-cg0sb0jJVpbHafcXV4DqKxsK/exec', {
+    const sheetRes = await fetch('https://script.google.com/macros/s/AKfycbw-T-WU1PIIly1fw9SCbE2xLqR_28KNpPODnDfewdZ69IVq8e0hTBITiZF0rj9cm5BG/exec', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({ firstName, email })
