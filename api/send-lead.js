@@ -13,7 +13,7 @@ export default async function handler(req, res) {
 
   const SELAR_URL = 'https://selar.com/8713g4z88e';
   const waMessage = `Hi Ola, I'm interested in your AI software Builder course. My name is ${firstName}.\n\nI have few questions. `;
-  const WHATSAPP_URL = `https://wa.me/2349036374359?text=${encodeURIComponent(waMessage)}`;
+  const WHATSAPP_URL = `https://wa.me/2349077693941?text=${encodeURIComponent(waMessage)}`;
 
   const emailHtml = `
     <div style="font-family:Arial,Helvetica,sans-serif;max-width:480px;margin:0 auto;padding:32px 24px;color:#111">
